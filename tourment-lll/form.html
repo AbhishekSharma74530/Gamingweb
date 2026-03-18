@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Participation Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="background-video">
+        <video autoplay loop muted>
+            <source src="background.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="form-container">
+        <h2>Game Participation Form</h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="8055d0be-c260-4299-a7bf-77fe827fd882">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="in-game-name">In-game Name:</label>
+            <input type="text" id="in-game-name" name="in-game-name" required>
+
+            <label for="contact-number">Contact Number:</label>
+            <input type="tel" id="contact-number" name="contact-number" required pattern="[0-9]{10}" title="Please enter a 10-digit phone number.">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="game">Name of the Game:</label>
+            <input type="text" id="game" name="game" required>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
